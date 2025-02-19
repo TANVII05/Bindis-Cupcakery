@@ -211,6 +211,7 @@ import Footer from './componentsz/Footer';
 import Cart from './components/Cart';
 import Checkout from './components/Checkout';
 import Jar from './components/jar'; // Import the Jar component
+import Jar from './components/jar'; // Import the Jar component
 import { StoreProvider } from './context/StoreContext';
 
 function App() {
