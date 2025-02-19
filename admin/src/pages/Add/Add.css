@@ -1,0 +1,330 @@
+ /* /* .add-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-top: 80px; // Adjust to ensure it is below the navbar 
+}
+
+.add-form {
+    width: 100%;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.add-form .form-group {
+    margin-bottom: 15px;
+}
+
+.add-form .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-form .form-group input,
+.add-form .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.add-form .form-group textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.add-form .form-group button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-form .form-group button:hover {
+    background-color: #0056b3;
+}   
+   .add-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-top: 80px; //Adjust to ensure it is below the navbar 
+}
+
+.add-form {
+    width: 100%;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.add-form .form-group {
+    margin-bottom: 15px;
+}
+
+.add-form .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-form .form-group input,
+.add-form .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.add-form .form-group textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.add-form .form-group button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-form .form-group button:hover {
+    background-color: #0056b3;
+} */
+ /* .add-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-top: 80px; // Adjust to ensure it is below the navbar 
+}
+
+.add-form {
+    width: 100%;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-img-upload {
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.add-img-upload p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.add-img-upload label {
+    cursor: pointer;
+}
+
+.add-img-upload img {
+    width: 100px; 
+    height: 100px;  
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.add-product-name,
+.add-product-description,
+.add-category,
+.add-price {
+    margin-bottom: 20px;
+}
+
+.add-product-name p,
+.add-product-description p,
+.add-category p,
+.add-price p {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-product-name input,
+.add-product-description textarea,
+.add-category select,
+.add-price input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.add-product-description textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+} */
+ .add-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-top: 80px; /* Adjust to ensure it is below the navbar */
+}
+
+.add-form {
+    width: 100%;
+    max-width: 800px; /* Increased max-width */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-img-upload {
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.add-img-upload p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.add-img-upload label {
+    cursor: pointer;
+}
+
+.add-img-upload img {
+    width: 100px; /* Adjust the size as needed */
+    height: 100px; /* Adjust the size as needed */
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.add-product-name,
+.add-product-description,
+.add-category,
+.add-price {
+    margin-bottom: 20px;
+}
+
+.add-product-name p,
+.add-product-description p,
+.add-category p,
+.add-price p {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-product-name input,
+.add-product-description textarea,
+.add-category select,
+.add-price input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.add-product-description textarea {
+    resize: vertical;
+    height: 150px; /* Increased height */
+}
+
+.add-category-price {
+    display: flex;
+    justify-content: space-between;
+}
+
+.add-category,
+.add-price {
+    flex: 1;
+}
+
+.add-category {
+    margin-right: 20px; /* Add space between category and price */
+}
+
+.add-btn {
+    width: 100%;
+    padding: 15px; /* Increased padding */
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px; /* Increased font size */
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,644 @@
+/* /* /* body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.bg-primary {
+  background-color: #b33b72; 
+}
+.text-primary {
+  color: #b33b72; 
+}
+
+.bg-secondary {
+  background-color: #f7e6ca; 
+}
+
+.text-secondary {
+  color: #f7e6ca;
+}
+
+.bg-tertiary {
+  background-color: #f5a623;
+}
+
+.text-tertiary {
+  color: #f5a623; 
+}
+
+input[type="email"],
+input[type="password"] {
+  border: 2px solid #b33b72;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+  accent-color: #b33b72;
+}
+
+button {
+  background-color: #b33b72;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #a32b62;
+}
+
+a {
+  color: #b33b72;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+label {
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.mb-4 {
+  margin-bottom: 16px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.rounded-lg {
+  border-radius: 10px;
+}
+
+.shadow-lg {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.inset-0 {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.bg-black {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bg-opacity-50 {
+  background-opacity: 0.5;
+}
+
+.p-6 {
+  padding: 24px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.top-2 {
+  top: 0.5rem;
+}
+
+.right-2 {
+  right: 0.5rem;
+}
+
+.text-white {
+  color: white;
+}
+
+.bg-red-600 {
+  background-color: #e3342f;
+}
+
+.hover\:bg-red-700:hover {
+  background-color: #cc1f1a;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.w-8 {
+  width: 2rem;
+}
+
+.h-8 {
+  height: 2rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.focus\:outline-none:focus {
+  outline: 0;
+}
+
+.focus\:ring-2:focus {
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.focus\:ring-secondary:focus {
+  box-shadow: 0 0 0 2px #f7e6ca;
+}
+
+.transition-all {
+  transition: all 0.3s ease;
+} 
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.bg-primary {
+  background-color: #f8c8dc; 
+
+.text-primary {
+  color: #f8c8dc;
+}
+
+.bg-secondary {
+  background-color: #fdf2e9; 
+}
+
+.text-secondary {
+  color: #fdf2e9;
+}
+
+.bg-tertiary {
+  background-color: #fde4c9; 
+}
+
+.text-tertiary {
+  color: #fde4c9; 
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  border: 2px solid #f8c8dc;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+  accent-color: #f8c8dc;
+}
+
+button {
+  background-color: #f8c8dc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #f7b3c9;
+}
+
+a {
+  color: #f8c8dc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+label {
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.mb-4 {
+  margin-bottom: 16px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.rounded-lg {
+  border-radius: 10px;
+}
+
+.shadow-lg {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.inset-0 {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.bg-black {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bg-opacity-50 {
+  background-opacity: 0.5;
+}
+
+.p-6 {
+  padding: 24px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.top-2 {
+  top: 0.5rem;
+}
+
+.right-2 {
+  right: 0.5rem;
+}
+
+.text-white {
+  color: white;
+}
+
+.bg-red-600 {
+  background-color: #e3342f;
+}
+
+.hover\:bg-red-700:hover {
+  background-color: #cc1f1a;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.w-8 {
+  width: 2rem;
+}
+
+.h-8 {
+  height: 2rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.focus\:outline-none:focus {
+  outline: 0;
+}
+
+.focus\:ring-2:focus {
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.focus\:ring-secondary:focus {
+  box-shadow: 0 0 0 2px #fdf2e9;
+}
+
+.transition-all {
+  transition: all 0.3s ease;
+}  */
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.bg-primary {
+  background-color: #f8c8dc; /* Lighter pastel primary color */
+}
+
+.text-primary {
+  color: #f8c8dc; /* Lighter pastel primary color */
+}
+
+.bg-secondary {
+  background-color: #fdf2e9; /* Lighter pastel secondary color */
+}
+
+.text-secondary {
+  color: #fdf2e9; /* Lighter pastel secondary color */
+}
+
+.bg-tertiary {
+  background-color: #fde4c9; /* Lighter pastel tertiary color */
+}
+
+.text-tertiary {
+  color: #fde4c9; /* Lighter pastel tertiary color */
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  border: 2px solid #f8c8dc;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+  accent-color: #f8c8dc;
+}
+
+button {
+  background-color: #f8c8dc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #f7b3c9;
+}
+
+a {
+  color: #f8c8dc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+label {
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.mb-4 {
+  margin-bottom: 16px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.rounded-lg {
+  border-radius: 10px;
+}
+
+.shadow-lg {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.inset-0 {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.bg-black {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bg-opacity-50 {
+  background-opacity: 0.5;
+}
+
+.p-6 {
+  padding: 24px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.top-2 {
+  top: 0.5rem;
+}
+
+.right-2 {
+  right: 0.5rem;
+}
+
+.text-white {
+  color: white;
+}
+
+.bg-red-600 {
+  background-color: #e3342f;
+}
+
+.hover\:bg-red-700:hover {
+  background-color: #cc1f1a;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.w-8 {
+  width: 2rem;
+}
+
+.h-8 {
+  height: 2rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.focus\:outline-none:focus {
+  outline: 0;
+}
+
+.focus\:ring-2:focus {
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.focus\:ring-secondary:focus {
+  box-shadow: 0 0 0 2px #fdf2e9;
+}
+
+.transition-all {
+  transition: all 0.3s ease;
+}
