@@ -78,12 +78,6 @@ export default function InfiniteMovingCards({
               <div className="p-6">
                 <h3 className="text-xl font-bold text-primary mb-2">{item.title}</h3>
                 <p className="text-tertiary mb-4 line-clamp-2">{item.description}</p>
-                <button 
-                  onClick={() => document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth' })}
-                  className="text-secondary hover:text-accent transition-colors cursor-pointer"
-                >
-                  Read More →
-                </button>
               </div>
             </div>
           </li>
