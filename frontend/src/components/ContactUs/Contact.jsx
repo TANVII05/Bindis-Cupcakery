@@ -9,7 +9,7 @@ function Contact() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
         className="text-center mb-16"
-      >
+      > 
         <h1 className="text-4xl font-bold text-primary mb-6">
           Contact Us
         </h1>
@@ -23,13 +23,13 @@ function Contact() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="bg-white p-8 rounded-lg shadow-lg"
+          className="bg-[#A7C1A8] p-8 rounded-lg shadow-lg"
         >
           <h2 className="text-2xl font-bold text-primary mb-6">Send us a Message</h2>
           <form className="space-y-6">
             <div>
               <label className="block text-gray-700 mb-2" htmlFor="name">
-                Name
+                Name 
               </label>
               <input
                 type="text"

@@ -1130,7 +1130,7 @@ function Home() {
 
       <div
         className="py-12"
-        style={{ backgroundColor: "#E6F0FF" }}
+        style={{ backgroundColor: "#FDFCDC" }}
       >
         <h1 className="text-3xl font-bold text-primary text-center mb-8">
           -Our Popular Items-
@@ -1314,8 +1314,8 @@ function Home() {
       </div>
 
       {/* Add Your Own Review Section */}
-      <div className="mt-10 mb-20 px-2 md:px-4 py-6 bg-gradient-to-br from-[#e0e7ff] to-[#f0fdfa] rounded-xl shadow-lg max-w-xs mx-auto">
-        <h2 className="text-base font-bold text-primary text-center mb-3">
+      <div className="mt-10 mb-20 px-2 md:px-4 py-6 rounded-xl shadow-lg max-w-xs mx-auto" style={{ backgroundColor: "#8E8DBE" }}>
+       <h2 className="text-1xl font-bold text-[#232946] text-center mb-3">
           Add Your Own Review
         </h2>
         <form className="flex flex-col gap-2 items-center">
@@ -1330,7 +1330,7 @@ function Home() {
             className="w-full max-w-xs px-2 py-1 rounded-md border border-gray-300 focus:border-primary focus:outline-none text-sm resize-none"
           />
           <div className="flex items-center gap-1">
-            <span className="text-sm font-semibold text-gray-700">Rating:</span>
+            <span className="text-sm font-semibold text-black">Rating:</span>
             {[1, 2, 3, 4, 5].map((n) => (
               <Star
                 key={n}
