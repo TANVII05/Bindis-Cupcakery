@@ -1313,40 +1313,40 @@ function Home() {
         </div>
       </div>
 
-      {/* Add Your Own Review Section */}
-      <div className="mt-10 mb-20 px-2 md:px-4 py-6 rounded-xl shadow-lg max-w-xs mx-auto" style={{ backgroundColor: "#8E8DBE" }}>
-       <h2 className="text-1xl font-bold text-[#232946] text-center mb-3">
+      {/* Add Your Own Review Section (Smaller Version) */}
+      <div className="mt-6 mb-10 px-3 md:px-4 py-6 rounded-lg shadow-md max-w-xs mx-auto bg-gradient-to-r from-[#C3E0DD] to-[#7bb7a5]">
+        <h2 className="text-lg font-semibold text-primary text-center mb-4">
           Add Your Own Review
-        </h2>
-        <form className="flex flex-col gap-2 items-center">
+          </h2>
+          <form className="flex flex-col gap-3 items-center">
           <input
             type="text"
             placeholder="Your Name"
-            className="w-full max-w-xs px-2 py-1 rounded-md border border-gray-300 focus:border-primary focus:outline-none text-sm"
+          className="w-full px-2 py-1 rounded-md border border-gray-300 focus:border-primary focus:outline-none text-sm"
+        />
+        <textarea
+          placeholder="Your Review"
+          rows={3}
+          className="w-full px-2 py-1 rounded-md border border-gray-300 focus:border-primary focus:outline-none text-sm resize-none"
+        />
+        <div className="flex items-center gap-1">
+          <span className="text-sm font-medium text-gray-700">Rating:</span>
+          {[1, 2, 3, 4, 5].map((n) => (
+          <Star
+            key={n}
+            filled={n <= reviewStars}
+            onClick={() => setReviewStars(n)}
+            size="text-base"
+          className="hover:scale-110"
           />
-          <textarea
-            placeholder="Your Review"
-            rows={2}
-            className="w-full max-w-xs px-2 py-1 rounded-md border border-gray-300 focus:border-primary focus:outline-none text-sm resize-none"
-          />
-          <div className="flex items-center gap-1">
-            <span className="text-sm font-semibold text-black">Rating:</span>
-            {[1, 2, 3, 4, 5].map((n) => (
-              <Star
-                key={n}
-                filled={n <= reviewStars}
-                onClick={() => setReviewStars(n)}
-                size="text-lg"
-                className="hover:scale-125"
-              />
-            ))}
-          </div>
-          <button
-            type="submit"
-            className="bg-[#1da1f2] text-white px-4 py-1.5 rounded-full font-semibold text-sm shadow-md hover:bg-[#0d8ddb] transition"
-          >
-            Submit
-          </button>
+        ))}
+        </div>
+        <button
+          type="submit"
+        className="bg-primary text-white px-4 py-1.5 rounded-full font-medium text-sm shadow hover:bg-secondary transition"
+        >
+          Submit Review
+        </button>
         </form>
       </div>
     </div>
